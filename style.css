@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+}
+
+.container {
+    width: 90%;
+    margin: 10px auto; /* reduced margin */
+    text-align: center;
+}
+
+.controls, .traversals {
+    margin: 10px 0;
+}
+
+input {
+    padding: 8px;
+    width: 150px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.node {
+    fill: #4CAF50;
+    stroke: #333;
+    stroke-width: 2px;
+}
+
+.node-text {
+    font-weight: bold;
+    fill: white;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    font-size: 16px;
+}
+
+line {
+    stroke: black;
+    stroke-width: 2;
+}
+
+.output, .complexity {
+    margin-top: 10px; /* reduced gap */
+}
+
+#result, #complexity {
+    background: #eef2f3;
+    padding: 8px;
+    border-radius: 5px;
+}

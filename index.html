@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Visual BST</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Visual Binary Search Tree</h1>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="insert()">Insert</button>
+        <button onclick="deleteNode()">Delete</button>
+        <button onclick="search()">Search</button>
+    </div>
+
+    <div class="traversals">
+        <button onclick="inorder()">Inorder</button>
+        <button onclick="preorder()">Preorder</button>
+        <button onclick="postorder()">Postorder</button>
+    </div>
+
+    <svg id="tree-container" width="100%" height="400"></svg>
+
+    <div class="output">
+        <h3>Output</h3>
+        <p id="result"></p>
+    </div>
+
+    <div class="complexity">
+        <h3>Complexity Analysis</h3>
+        <p id="complexity"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
